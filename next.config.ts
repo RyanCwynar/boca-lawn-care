@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: "/boca-lawn-care",
+  assetPrefix: "/boca-lawn-care/",
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
